@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="VoxCPM 2026 logo" width="96"></p>
 <h1 align="center">VoxCPM 2026</h1>
 <p align="center">Tokenizer-free multilingual text-to-speech from OpenBMB: a 2B model speaking 30 languages at 48 kHz, with voice design from a text description and cloning from a short audio clip, running locally on CUDA or CPU</p>
+<p align="center"><b>VoxCPM 2026 2.0.3 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -183,6 +184,14 @@ Added voxcpm validate for training manifests and optional ref_audio entries in f
 Both are frames of the official Gradio web demo shipped in the repository, app.py, rendered locally on Windows-style settings with the package's own assets. The first is the landing view: the VoxCPM logo, the three usage modes, the reference audio drop zone, the Ultimate Cloning toggle, the Control Instruction and Target Text boxes and the Generate Speech button. The second is the same window with an example control instruction and target text typed in and Advanced Settings open, showing reference audio enhancement through ZipEnhancer, text normalization through wetext, CFG Scale, LocDiT steps and the seed field.
 
 </details>
+
+<details>
+<summary>Where can I download VoxCPM 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the VoxCPM 2026 2.0.3 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: voxcpm 2026 free download, voxcpm 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
